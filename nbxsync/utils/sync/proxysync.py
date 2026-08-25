@@ -95,9 +95,9 @@ class ProxySync(ZabbixSyncBase):
         self.obj.tls_connect = data.get('tls_connect', self.obj.tls_connect)
 
         self.obj.tls_accept = tls_accept
-        self.obj.tls_issuer = data.get('tls_issuer', '')
-        self.obj.tls_subject = data.get('tls_subject', '')
-        self.obj.tls_psk_identity = data.get('tls_psk_identity', '')
+        self.obj.tls_issuer = data.get('tls_issuer', self.obj.tls_issuer)
+        self.obj.tls_subject = data.get('tls_subject', self.obj.tls_subject)
+        self.obj.tls_psk_identity = data.get('tls_psk_identity', self.obj.tls_psk_identity)
 
         # # Do not sync tls_psk back — write-only
 
